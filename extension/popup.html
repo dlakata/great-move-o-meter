@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Great-Move-O-Meter</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="" width="20" height="20">
+    <h1>Great-Move-O-Meter</h1>
+    <label class="switch" title="Turn on or off">
+      <input type="checkbox" id="enabled"><span></span>
+    </label>
+  </header>
+
+  <p class="note">Works on <b>chess.com/play/computer</b> only: games against bots. It stays off in games against people.</p>
+
+  <section>
+    <h2>Alert me when this is available</h2>
+    <label class="radio"><input type="radio" name="alertOn" value="great"> <span class="tag brilliant">!!</span> Brilliant or <span class="tag great">!</span> Great move</label>
+    <label class="radio"><input type="radio" name="alertOn" value="brilliant"> <span class="tag brilliant">!!</span> Brilliant move only</label>
+    <label class="check"><input type="checkbox" id="alertMate"> <span class="tag mate">M4</span> Checkmate in 4 moves or fewer</label>
+  </section>
+
+  <section>
+    <h2>Show the move itself</h2>
+    <label class="radio"><input type="radio" name="reveal" value="click"> Only when I click “Show move” (find it yourself first)</label>
+    <label class="radio"><input type="radio" name="reveal" value="auto"> Right away, with an arrow on the board</label>
+  </section>
+
+  <section>
+    <h2>Display</h2>
+    <label class="check"><input type="checkbox" id="sound"> Play a chime on alerts</label>
+    <label class="check"><input type="checkbox" id="showEval"> Show win chance and eval</label>
+    <label class="check"><input type="checkbox" id="showLastMoves"> Label the last moves (Best, Blunder, …)</label>
+  </section>
+
+  <section>
+    <h2>Longest engine think: <output id="thinkTimeOut"></output></h2>
+    <input type="range" id="thinkTime" min="500" max="5000" step="250">
+    <div class="hint">A limit, not a wait: the engine usually finishes in under half a second.</div>
+  </section>
+
+  <footer>Drag the panel by its title bar; double-click it to put it back next to the board.</footer>
+  <script src="popup.js"></script>
+</body>
+</html>

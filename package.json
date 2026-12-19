@@ -1,0 +1,16 @@
+{
+  "name": "great-move-o-meter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension that flags Brilliant/Great moves in chess.com bot games",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "vendor": "node scripts/vendor.mjs",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "chess.js": "1.4.0",
+    "stockfish": "19.0.2"
+  }
+}
